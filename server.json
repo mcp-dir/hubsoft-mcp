@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mcp-dir/hubsoft-mcp",
   "title": "HubSoft",
-  "description": "Your internet provider's HubSoft ERP through the official integration API. You provide the provider'",
+  "description": "HubSoft ISP ERP: overdue invoices, daily receipts for bank reconciliation and customers. Read-only.",
   "version": "0.1.0",
   "repository": {
     "url": "https://github.com/mcp-dir/hubsoft-mcp",
