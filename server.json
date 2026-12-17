@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/hubsoft-mcp",
+  "title": "HubSoft",
+  "description": "Your internet provider's HubSoft ERP through the official integration API. You provide the provider'",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/hubsoft-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_hubsoft"
+    }
+  ]
+}
